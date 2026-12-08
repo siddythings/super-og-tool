@@ -68,7 +68,7 @@ Open [http://localhost:3000](http://localhost:3000). The root route redirects to
 The project is configured for shadcn/ui in `components.json`. Add a component with:
 
 ```bash
-npx shadcn@latest add button
+npx shadcn@latest add table
 ```
 
 Components are generated into `components/ui/`. Use the `cn` helper from `lib/utils.ts` to merge class names.
